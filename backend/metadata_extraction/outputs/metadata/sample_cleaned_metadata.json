@@ -1,0 +1,90 @@
+{
+  "policy_name": "Health Add-ons",
+  "policy_type": "Health Insurance Add-on",
+  "provider_name": "Aditya Birla Health Insurance Co. Limited (IRDAI Reg.153)",
+  "coverage_details": [
+    {
+      "benefit_name": "Future Secure",
+      "description": "Covers Non-Medical Expenses, Sum Insured Inflation Protector, and No Claim Bonus protector.",
+      "conditions": "Subject to terms, conditions, and exclusions of the policy and base policy. Sum Insured and sub-limits apply as specified in the Policy Schedule/Product Benefit Table.",
+      "sub_benefits": [
+        "Non-Medical Expense waiver: Covers cost of Non-Medical Items listed under Annexure I.",
+        "Sum Insured Inflation Protector: Provides additional increase in Sum Insured under the Base Policy based on the Inflation rate.",
+        "No Claim Bonus protector: No Claim Bonus will not be impacted or reduced at renewals if the total claims amount payable in the previous Policy Year under the Base Policy does not exceed the 25% of the Sum Insured under the Base Policy."
+      ]
+    },
+    {
+      "benefit_name": "Cancer Hospitalization Booster",
+      "description": "Provides an additional Sum Insured towards Medical Expenses incurred for Hospitalization in case of “Cancer of Specified Severity”.",
+      "conditions": "Benefit utilized only after the Sum Insured under the Base Policy has been completely exhausted. Total amount payable shall not exceed the sum total of the Sum Insured, No Claim Bonus, Super NCB, and Cancer Hospitalization Booster. Co-payment, if any applicable for Base Policy shall not apply to this add-on cover.",
+      "sub_benefits": [
+        "Reasonable and Customary Charges for Room Rent",
+        "ICU Charges",
+        "Operation theatre expenses",
+        "Medical Practitioner’s fees",
+        "Qualified Nurses’ charges",
+        "Medicines, drugs and other allowable consumables",
+        "Investigative tests or diagnostic procedures",
+        "Anaesthesia, blood, oxygen and blood transfusion charges",
+        "Surgical appliances and prosthetic devices"
+      ]
+    },
+    {
+      "benefit_name": "Pre – hospitalization Medical Expenses",
+      "description": "Covers Pre-hospitalization Medical Expenses incurred in respect of an Illness or Injury that occurs during the Policy Period.",
+      "conditions": "Claim accepted for In-patient Hospitalization or Day Care Treatment under Section 2. Cancer Hospitalization Booster for the same Illness/Injury.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Post – hospitalization Medical Expenses",
+      "description": "Covers Post-hospitalization Medical Expenses incurred following an Illness or Injury that occurs during the Policy Period.",
+      "conditions": "Claim accepted for In-patient Hospitalization under Section 2 (Cancer Hospitalisation Booster) for the same Illness/Injury.",
+      "sub_benefits": []
+    },
+    {
+      "benefit_name": "Day Care Treatment",
+      "description": "Covers the Medical Expenses incurred on the Insured Person’s Day Care Treatment during the Policy Period following an Illness or Injury that occurs during the Policy Period.",
+      "conditions": "The Day Care Treatment is Medically Necessary Treatment and follows the written advice of a Medical Practitioner; The treatment(s) covered under this benefit shall be limited to treatment of Cancer on Day care basis only.",
+      "sub_benefits": []
+    }
+  ],
+  "exclusions": [
+    {
+      "category": "Cancer of Specified Severity Exclusions",
+      "description": "Specific tumors and cancers that are excluded from the definition of Cancer of Specified Severity.",
+      "details": "All tumors histologically described as carcinoma in situ, benign, pre-malignant, borderline malignant, low malignant potential, neoplasm of unknown behavior, or non-invasive. Any non-melanoma skin carcinoma unless there is evidence of metastases to lymph nodes or beyond; Malignant melanoma that has not caused invasion beyond the epidermis; All tumors of the prostate unless histologically classified as having a Gleason score greater than 6 or having progressed to at least clinical TNM classification T2N0M0; All Thyroid cancers histologically classified as T1N0M0 (TNM Classification) or below; Chronic lymphocytic leukemia less than RAI stage 3; Non-invasive papillary cancer of the bladder histologically described"
+    },
+    {
+      "category": "General Exclusions",
+      "description": "Expenses towards OPD treatment is not covered under Day Care Treatment benefit.",
+      "details": "OPD treatment is not covered under Day Care Treatment Benefit."
+    }
+  ],
+  "claim_process": {
+    "intimation": {
+      "timeline": "As per Base Policy",
+      "methods": [],
+      "contact_numbers": [],
+      "email_addresses": []
+    },
+    "documents_required": [
+      "As per Base Policy"
+    ],
+    "settlement_timeline": "As per Base Policy",
+    "special_procedures": "All claims must be made in accordance with the procedure set out in Base Policy unless otherwise stated and covered in Section III of these policy terms and conditions."
+  },
+  "contact_info": {
+    "customer_care": "1800 270 7000",
+    "toll_free": "1800 270 7000",
+    "email": "care.healthinsurance@adityabirlacapital.com",
+    "website": "adityabirlahealthinsurance.com",
+    "address": "9th Floor, Tower 1, One World Centre, Jupiter Mills Compound, 841, Senapati Bapat Marg, Elphinstone Road, Mumbai 400013.",
+    "grievance_contact": null
+  },
+  "waiting_periods": [],
+  "sum_insured": "i) For an Individual Policy, the amount specified in the Policy Schedule against an Insured Person which is Our maximum, total and cumulative liability for any and all claims arising during a Policy Year in respect of that Insured Person. ii) For a Family Floater Policy, the amount specified in the Policy Schedule which is Our maximum, total and cumulative liability for any and all claims arising during a Policy Year in respect of any and all Insured Persons.",
+  "premium_details": "The Policy may be renewed by mutual consent and in such event the Renewal premium should be paid to Us on or before the date of expiry of the Policy and in no case later than the Grace Period of 30 days from the expiry of the Policy.",
+  "source_file": "sample_cleaned.txt",
+  "generated_by": "Gemini API",
+  "extraction_date": "1761671546.3576279"
+}
