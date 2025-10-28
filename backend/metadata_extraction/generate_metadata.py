@@ -365,17 +365,26 @@ def process_policy_file(text_path, output_path, verify=True):
 # ------------------------------------
 if __name__ == "__main__":
     script_dir = Path(__file__).parent
-    
-    # Paths
-    input_file = script_dir.parent / "outputs" / "clean_text" / "sample_cleaned.txt"
-    output_file = script_dir / "outputs" / "metadata" / "sample_cleaned_metadata.json"
-    
-    output_file.parent.mkdir(parents=True, exist_ok=True)
-    
-    print(f"📁 Input: {input_file}")
-    print(f"📁 Output: {output_file}")
-    
-    if input_file.exists():
-        process_policy_file(str(input_file), str(output_file), verify=False)
-    else:
-        print(f"❌ Input file not found: {input_file}")
+
+    input_dir = script_dir.parent / "outputs" / "clean_text"
+    output_dir = script_dir / "outputs" / "metadata"
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    print(f"📁 Looking for text files in: {input_dir}")
+
+    txt_files = list(input_dir.glob("*.txt"))
+
+    if not txt_files:
+        print("❌ No cleaned text files found in clean_text folder.")
+        exit(1)
+
+    for txt_file in txt_files:
+        output_file = output_dir / f"{txt_file.stem}_metadata.json"
+        print(f"\n------------------------------------------------------------")
+        print(f"📝 Processing: {txt_file.name}")
+        print(f"📄 Output will be saved to: {output_file.name}")
+        print(f"------------------------------------------------------------")
+
+        process_policy_file(str(txt_file), str(output_file), verify=False)
+
+    print("\n✅✅ All metadata extraction completed successfully!")

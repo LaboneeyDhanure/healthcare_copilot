@@ -103,9 +103,9 @@ def build_vector_store(embedding_pkl: str, index_path: str, metadata_path: str):
 
 if __name__ == "__main__":
     # Example usage
-    embedding_pkl = "outputs/policy_embeddings.pkl"
-    index_path = "outputs/policy_index.faiss"
-    metadata_path = "outputs/policy_metadata.pkl"
+    embedding_pkl = "embeddings/outputs/all_policy_embeddings.pkl"
+    index_path = "embeddings/outputs/policy_index.faiss"
+    metadata_path = "embeddings/outputs/policy_metadata.pkl"
 
     if Path(embedding_pkl).exists():
         print("⚙️ Building vector store from embeddings...")

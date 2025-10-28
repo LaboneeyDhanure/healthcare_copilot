@@ -264,14 +264,13 @@ if __name__ == "__main__":
     # Example usage
     
     # Option 1: Embed single file
-    metadata_file = "../metadata_extraction/outputs/metadata/sample_cleaned_metadata.json"
-    output_file = "outputs/policy_embeddings.pkl"
-    
-    if Path(metadata_file).exists():
-        print("="*60)
-        print("EMBEDDING SINGLE POLICY")
-        print("="*60)
-        embed_metadata_file(metadata_file, output_file)
+    metadata_dir = "metadata_extraction/outputs/metadata"
+    output_file = "embeddings/outputs/all_policy_embeddings.pkl"
+
+    print("="*60)
+    print("EMBEDDING ALL POLICIES")
+    print("="*60)
+    embed_metadata_directory(metadata_dir, output_file)
     
     # Option 2: Embed entire directory
     # metadata_dir = "../metadata_extraction/outputs/metadata"
