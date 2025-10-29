@@ -1,0 +1,35 @@
+{
+  "name": "healthcare-secure-chatbot",
+  "version": "1.0.0",
+  "description": "AI-powered health insurance recommendation chatbot - Vanilla JavaScript",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "frontend": "node server.js",
+    "backend": "cd backend && python api.py",
+    "install-all": "npm install"
+  },
+  "keywords": [
+    "healthcare",
+    "insurance",
+    "chatbot",
+    "ai",
+    "vanilla-javascript",
+    "gemini",
+    "recommendation"
+  ],
+  "author": "Healthcare Secure Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
